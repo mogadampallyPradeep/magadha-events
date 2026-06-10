@@ -1,0 +1,7 @@
+# Local brainstorming / tooling artifacts
+.superpowers/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/

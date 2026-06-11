@@ -1,0 +1,6 @@
+# Netlify build config. The build step scans the gallery/ folder and regenerates
+# gallery/manifest.json so dropped-in photos appear automatically. Publish the repo
+# root as-is (still a plain static site — Node is only used to write the manifest).
+[build]
+  command = "node generate-gallery.js"
+  publish = "."

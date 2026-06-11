@@ -28,10 +28,21 @@ and blurbs) lives in the `<section id="decor">` block in `index.html`.
 Open `index.html` in a browser, or run `python -m http.server` and visit
 http://localhost:8000.
 
+## Add your own gallery photos
+Drop image files (JPG/PNG/WebP) into the **`gallery/`** folder, name them in display
+order (e.g. `01-mandap.jpg`, `02-thali.jpg`), and push. The gallery shows **every**
+image in that folder automatically — no code changes. See `gallery/README.md` for details.
+(While `gallery/` is empty, the built-in sample photos in `images/` are shown instead.)
+
+How it works: `generate-gallery.js` scans `gallery/` and writes `gallery/manifest.json`;
+`js/main.js` reads that list to build the gallery tiles. Netlify runs the script on every
+deploy. For local preview after adding photos, run `node generate-gallery.js` then refresh.
+
 ## Deploy (Netlify)
 Connected to GitHub repo `mogadampallyPradeep/magadha-events`. Every push to `main`
-auto-deploys.
-- Build command: *(none)*
+auto-deploys (config in `netlify.toml`).
+- Build command: `node generate-gallery.js` (regenerates the gallery manifest)
 - Publish directory: repo root (`/`)
 
-GitHub Pages is an alternative: enable Pages on the `main` branch, root folder.
+GitHub Pages is an alternative (root folder of `main`), but it won't run the build step —
+run `node generate-gallery.js` locally and commit `gallery/manifest.json` after adding photos.

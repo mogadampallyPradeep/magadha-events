@@ -44,7 +44,7 @@ a { color: inherit; text-decoration: none; }
 /* ---------- Hero ---------- */
 .hero { position: relative; min-height: 88vh; display: flex; align-items: center;
   background: linear-gradient(135deg,#5c0a1f 0%,#7a0e29 60%,#9b1530 100%),
-    url("../images/hero.svg"); background-size: cover; background-position: center; background-blend-mode: multiply; }
+    url("../images/hero.jpg"); background-size: cover; background-position: center; background-blend-mode: multiply; }
 .hero-overlay { position: absolute; inset: 0; background: rgba(40,5,15,.35); }
 .hero-content { position: relative; text-align: center; color: var(--cream); }
 .hero-mark { font-size: 3rem; }
